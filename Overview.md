@@ -6,6 +6,6 @@ It's powered by [Flask](http://flask.pocoo.org/) and uses typical [freebase RDF 
 
 We have three major components in there:
 
-1. **Flask frontend** that allows logged-in users to access their group's gantt charts.
+1. **Flask frontend** that allows logged-in users to view their group's gantt charts.
 2. Cayley graph **database driver** is self-sufficient module that is built on top of [Pyley](https://github.com/ziyasal/pyley) and provides a list of essential functions which are specific to the schema of our quads.
 3. **Geospatial search** -- TBA 
