@@ -1,6 +1,6 @@
-## Cayley Database 
+### Cayley Database 
 
-### How to start work
+#### How to start work
 
 Instruction for Cayley you can find [here](https://github.com/cayleygraph/cayley/blob/master/docs/Quickstart-As-Application.md). Example of the configuration file for the current (21.04.2019) version of Cayley [here](https://github.com/fenchelfen/gantt-cayley/blob/master/cayley_db/config.yml)
 
