@@ -27,4 +27,5 @@ First of all, there is a need to specify relations between labels of database an
         type(Task): "TASK"
     }
 
+#### ```def __init__(address)```
 
