@@ -1,3 +1,3 @@
 ### Flask and Plotly
 
-This project benefits from [Plotly](https://plot.ly/) features a lot. For instance, we don't store our charts in [Cayley](https://github.com/cayleygraph/cayley. Instead, we store links to [Plotly](https://plot.ly/) services where all the necessary charts data is hosted. We easily retrieve all the information using [their API](https://plot.ly/python/embedding-plotly-graphs-in-HTML/).
+This project benefits from [Plotly](https://plot.ly/) features a lot. For instance, we don't store our charts in [Cayley](https://github.com/cayleygraph/cayley). Instead, we store links to [Plotly](https://plot.ly/) services where all the necessary charts data is hosted. We easily retrieve all the information using [their API](https://plot.ly/python/embedding-plotly-graphs-in-HTML/).
