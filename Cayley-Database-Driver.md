@@ -32,5 +32,21 @@ First of all, there is a need to specify relations between labels of database an
 Address specifies url of Cayley Database  
 Default is http://localhost:64210/api/v1/query/gizmo 
 
-#### def get_user_by_id(
+#### def get_user_by_id(self, user_id)
+
+Returns User object with given user_id. If such user_id is not present in the database, returns None. 
+user_id is an integer value
+
+#### def get_object_by_id(self, object_type, object_id)
+
+Returns object of the given type with the given id. 
+If such an object is not present in the database, returns None. 
+
+object_type is a string (e.g., "user", "group", etc.) 
+
+#### def filter_by(self, node_type, value=None)
+
+
+
+
 ```Python 
