@@ -52,6 +52,22 @@ or
   
 Returns list of values of the given **type** if it is an **attribute type** with the given value. Allows checking whether the given value is present in the database. 
 
+#### def get_quads(self, label, relation, value):
+???? Misha, help
+
+#### def add_object(self, object_)
+
+Adds given object to the database, generates a new id for it
+
+#### def add_objects(self, objects)
+
+Adds given objects to the database, generates new ids for them  
+  
+objects is a list (may contain objects of different types)
+
+#### def edit(self, old_object, new_object)
+
+
 
 
 ```Python 
