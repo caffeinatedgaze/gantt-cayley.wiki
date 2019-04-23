@@ -47,7 +47,9 @@ object_type is a string (e.g., "user", "group", etc.)
 #### def filter_by(self, node_type, value=None)
 
 Returns list of objects of the given **type** if it is an **object type** (e.g., "user", "group", etc.). Values are not considered  
+  
 or   
+  
 Returns list of values of the given **type** if it is an **attribute type** with the given value. Allows checking whether the given value is present in the database. 
 
 
