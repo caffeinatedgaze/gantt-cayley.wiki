@@ -67,7 +67,16 @@ objects is a list (may contain objects of different types)
 
 #### def edit(self, old_object, new_object)
 
+Deletes an old version of the object and adds new to the database
 
+#### def delete_object(self, object_)
 
+Deletes the given object from the database
+
+#### def delete_objects(self, objects)
+
+Deletes the given objects from the database
+
+objects is a list (may contain objects of different types)
 
 ```Python 
