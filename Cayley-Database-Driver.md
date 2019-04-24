@@ -29,24 +29,32 @@ First of all, there is a need to specify relations between labels of database an
 
 #### Usage
 
-``` Python def \_\_init\_\_(self, address="") ```
+``` Python
+def __init__(self, address="") 
+``` 
 
 The address specifies url of Cayley Database  
 Default is http://localhost:64210/api/v1/query/gizmo 
 
-#### def get_user_by_id(self, user_id)
+``` Python
+def get_user_by_id(self, user_id)
+```
 
 Returns User object with given user_id. If such user_id is not present in the database, returns None. 
 user_id is an integer value
 
-#### def get_object_by_id(self, object_type, object_id)
+``` Python
+def get_object_by_id(self, object_type, object_id)
+``` 
 
 Returns object of the given type with the given id. 
 If such an object is not present in the database, returns None. 
 
 object_type is a string (e.g., "user", "group", etc.) 
 
-#### def filter_by(self, **kwargs)
+``` Python
+def filter_by(self, **kwargs)
+``` 
 
 Returns list of objects that match given filter arguments. 
 
@@ -58,25 +66,35 @@ If objects of different types will have attributes with the same name (e.g. we h
 
 * driver.filter_by(name="somename") will return a list of Project/Group objects that have name "somename". 
 
-#### def add_object(self, object_)
+``` Python
+def add_object(self, object_)
+``` 
 
 Adds given object to the database, generates a new id for it
 
-#### def add_objects(self, objects)
+``` Python
+def add_objects(self, objects)
+```
 
 Adds given objects to the database, generates new ids for them  
   
 objects is a list (may contain objects of different types)
 
-#### def edit(self, old_object, new_object)
+``` Python
+def edit(self, old_object, new_object)
+``` 
 
 Deletes an old version of the object and adds new to the database
 
-#### def delete_object(self, object_)
+``` Python
+def delete_object(self, object_)
+```
 
 Deletes the given object from the database
 
-#### def delete_objects(self, objects)
+``` Python
+def delete_objects(self, objects)
+```
 
 Deletes the given objects from the database
 
