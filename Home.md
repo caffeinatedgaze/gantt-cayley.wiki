@@ -8,4 +8,4 @@ We have three major components in there:
 
 1. [Flask frontend](https://github.com/fenchelfen/gantt-cayley/wiki/Flask-and-Plotly) that allows logged-in users to view their group's gantt charts.
 2. [Cayley database driver](https://github.com/fenchelfen/gantt-cayley/wiki/Cayley-Database-Driver) is a self-sufficient module that is built on top of [Pyley](https://github.com/ziyasal/pyley) and provides a list of essential functions which are specific to the schema of our quads.
-3. [Geospatial search](https://github.com/fenchelfen/gantt-cayley/wiki/Geospatial-search) — TBA 
+3. [Geospatial search](https://github.com/fenchelfen/gantt-cayley/wiki/Geospatial-search) — essentially, this is a file written in Gizmo, we use this file to query Cayley's Gizmo API by means of a post requests. Plotting is made using Plotly. 
