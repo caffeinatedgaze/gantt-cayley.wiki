@@ -27,7 +27,9 @@ First of all, there is a need to specify relations between labels of database an
         type(Task): "TASK"
     }
 
-#### def \_\_init\_\_(self, address="")
+#### Usage
+
+``` Python def \_\_init\_\_(self, address="") ```
 
 The address specifies url of Cayley Database  
 Default is http://localhost:64210/api/v1/query/gizmo 
