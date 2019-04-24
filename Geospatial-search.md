@@ -17,7 +17,7 @@ To make it efficient, we used Gizmo — Cayley's native querying language. Gizmo
 
 This module can be used in the following way: `python spatial_query.py 5 2` where the arguments characterize the project under consideration.
 
-The output in this case will be:
+The output in this case will be top 5 closest projects:
 
 ```
 200 OK
