@@ -7,11 +7,11 @@ x — the number of assignees working on the project
 y — the number of tasks in the project
 ```
 
-Euclid is our distance function.
+*Euclid* is our distance function.
 
 Geospatial search feature is not default for Cayley. So we had to create it on our own.
 
-To make it efficient, we used Gizmo — Cayley's native querying language. Gizmo code for the spatial query is used it to talk to Cayley Gizmo API using python.
+To make it efficient, we used *Gizmo* — Cayley's native querying language. Gizmo code for the spatial query is used it to talk to Cayley Gizmo API using Python.
 
 ### Spatial query modules:
 1. [Gizmo](https://github.com/fenchelfen/gantt-cayley/blob/master/spatial_query.js)
