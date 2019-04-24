@@ -12,7 +12,13 @@ Instruction for Cayley you can find [here](https://github.com/cayleygraph/cayley
 #### Setup
 
 First of all, there is a need to specify relations between labels of database and models' classes using types and labels dictionaries
-    
+In labels first part of the tuple is a label which is used to identify the type of object in the database, second part indicates quad where this label is placed.   
+For example, for user:   
+```
+user/2 username "Coder" USER .   
+user/2 email "some@ya.ru" . 
+```
+
      types = {
         "USER": User,
         "GROUP": Group,
@@ -21,10 +27,10 @@ First of all, there is a need to specify relations between labels of database an
     }
 
     labels = {
-        type(User): "USER",
-        type(Group): "GROUP",
-        type(Project): "PROJECT",
-        type(Task): "TASK"
+        type(User()): ("USER", "username"),
+        type(Group()): ("GROUP" "name"),
+        type(Project()): ("PROJECT", "name"),
+        type(Task()): ("TASK", "title")
     }
 
 #### Usage
@@ -34,7 +40,7 @@ def __init__(self, address="")
 ``` 
 
 The address specifies url of Cayley Database  
-Default is http://localhost:64210/api/v1/query/gizmo 
+Default is http://localhost:64210/
 
 ``` Python
 def get_user_by_id(self, user_id)
