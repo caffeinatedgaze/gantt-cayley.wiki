@@ -6,7 +6,7 @@ Instruction for Cayley you can find [here](https://github.com/cayleygraph/cayley
 
 #### Structure 
 
-![](https://imgur.com/Tas4GKa)
+![](https://imgur.com/Tas4GKa.png)
 
 Such structure is consistent with the nature of our project. 
 1) Find User who wants to log in. 
