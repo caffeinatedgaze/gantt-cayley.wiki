@@ -12,7 +12,7 @@ Such structure is consistent with the nature of our project.
 1) Find User who wants to log in. 
 2) Find all groups where he is a part of. 
 3) Find all the projects of this group.
-4) Find all tasks and build a chart
+4) Find all projects' tasks and build a chart
 
 ### Class Database Driver
 
